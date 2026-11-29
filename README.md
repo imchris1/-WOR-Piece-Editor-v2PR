@@ -241,6 +241,12 @@ Press `Win+R`, type `%APPDATA%\BattlefieldForge` and press Enter. Send the file 
 
 ## What's new
 
+**29 November 2026**
+
+- **Fixed: play zones pointed the wrong way in the game, so players were "out of bounds" on the way to the capture point.** The game turns every play zone and staging area by a rotation stored with it in the level. The editor drew and exported zones without that turn, so a zone that was moved, turned, reshaped or laid on another battlefield came out pointing another way on the server. Zones are now drawn exactly as the game has them and exported to match. Measured on a real map: at Alexander Farm none of the area's 24 spawn and capture points lay inside the play zone the server was running; from this build all 24 do, as in the game's own level. (Checked on the files; not yet seen in the game.)
+- **If your map was saved by an older build: open it, check the zones, export again.** On opening, a notice says how many zones were corrected; those may look turned compared with before, because before they were drawn wrongly. For each game mode you use, see that the play zone holds its spawn points and capture point and each staging area holds its side's base spawns, put right any that do not, then save and export and send both files to the server and the players again. Zones you drew or fitted by hand are left exactly as you drew them.
+- **Turning a selection now turns a selected zone's shape with it**, not only its place.
+
 **28 November 2026**
 
 - **Fixed: on a big map, new track (and other pieces) showed only as a thin outline.** Seen on a map with 180,000 objects, most of them trees: the Rail tool laid its track, but the view drew it as a faint orange outline, so it looked as if nothing had been placed. The view draws a set amount of real model detail each frame and the trees were using all of it. Buildings, fences, props and track are now drawn first, then the trees near you, then the rest.
