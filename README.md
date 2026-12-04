@@ -241,6 +241,18 @@ Press `Win+R`, type `%APPDATA%\BattlefieldForge` and press Enter. Send the file 
 
 ## What's new
 
+**4 December 2026**
+
+Update. New in this build (checked on the exported files; not yet seen in the game):
+
+- **Zone corners.** Right-click a zone to add a corner or take one away.
+- **Copy a point.** Right-click a spawn point, gun or flag to copy it. Every player then needs your map files, and the export says so.
+- **Rivers, streams and ponds.** Lay a river or a stream from the Tools menu; right-click the ground to dig a pond.
+- **Your map on the in-game map.** The export draws the game's map pictures from your ground, water, roads, trees and buildings. They go into the players' map file, which is about 120 MB bigger for it, so **players need the Map Patcher from this build** to install it.
+- **Redo.** Ctrl+Y, and undo now goes back 200 steps.
+- **Safer upload.** A file sent to the server replaces the old one only when it has arrived whole.
+- **Real terrain anywhere.** Elevation now loads outside the US too (no satellite picture there yet), and a place higher than the editor's limit is brought down whole instead of being cut flat at the top.
+
 **29 November 2026**
 
 - **Fixed: Conquest and Contention could put everyone out of bounds.** The level holds four copies of the Conquest layout and the game picks one. The editor laid the points of copies 2, 3 and 4 on your battlefield but left their play zones, staging areas and capture areas in the stock shapes. Measured on a real map: the play zone of copy 2 held 2 of its 25 spawn and capture points. All four copies now get the shapes you see for Conquest in the editor. (Checked on the exported files; not yet seen in the game.)
